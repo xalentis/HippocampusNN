@@ -1,0 +1,179 @@
+Experiment 1:
+Injecting 1800 novelty samples into the training data...
+
+--- Starting Training (Without Hippocampus) ---
+Epoch 1/10, Acc: 0.9870, Hippocampus Size: 0/2000
+Epoch 2/10, Acc: 0.9880, Hippocampus Size: 0/2000
+Epoch 3/10, Acc: 0.9900, Hippocampus Size: 0/2000
+Epoch 4/10, Acc: 0.9898, Hippocampus Size: 0/2000
+Epoch 5/10, Acc: 0.9896, Hippocampus Size: 0/2000
+Epoch 6/10, Acc: 0.9899, Hippocampus Size: 0/2000
+Epoch 7/10, Acc: 0.9901, Hippocampus Size: 0/2000
+Epoch 8/10, Acc: 0.9898, Hippocampus Size: 0/2000
+Epoch 9/10, Acc: 0.9898, Hippocampus Size: 0/2000
+Epoch 10/10, Acc: 0.9876, Hippocampus Size: 0/2000
+Injecting 1800 novelty samples into the training data...
+
+--- Starting Training (With Hippocampus) ---
+Epoch 1/10, Acc: 0.8954, Hippocampus Size: 2000/2000
+Epoch 2/10, Acc: 0.8800, Hippocampus Size: 2000/2000
+Epoch 3/10, Acc: 0.8873, Hippocampus Size: 2000/2000
+Epoch 4/10, Acc: 0.8807, Hippocampus Size: 2000/2000
+Epoch 5/10, Acc: 0.8890, Hippocampus Size: 2000/2000
+Epoch 6/10, Acc: 0.8924, Hippocampus Size: 2000/2000
+Epoch 7/10, Acc: 0.8967, Hippocampus Size: 2000/2000
+Epoch 8/10, Acc: 0.8852, Hippocampus Size: 2000/2000
+Epoch 9/10, Acc: 0.8916, Hippocampus Size: 2000/2000
+Epoch 10/10, Acc: 0.8939, Hippocampus Size: 2000/2000
+
+==================================================
+                      RESULTS
+==================================================
+Novelty Fraction in Training Data: 3.0%
+Final Accuracy (Baseline):      0.9876
+Final Accuracy (w/ Hippocampus):  0.8939
+==================================================
+
+Experiment 2:
+--- Starting Training (Without Hippocampus) ---
+Epoch 1/10, Acc: 0.9858, Hippocampus Size: 0/5000
+Epoch 2/10, Acc: 0.9880, Hippocampus Size: 0/5000
+Epoch 3/10, Acc: 0.9894, Hippocampus Size: 0/5000
+Epoch 4/10, Acc: 0.9894, Hippocampus Size: 0/5000
+Epoch 5/10, Acc: 0.9910, Hippocampus Size: 0/5000
+Epoch 6/10, Acc: 0.9877, Hippocampus Size: 0/5000
+Epoch 7/10, Acc: 0.9896, Hippocampus Size: 0/5000
+Epoch 8/10, Acc: 0.9895, Hippocampus Size: 0/5000
+Epoch 9/10, Acc: 0.9900, Hippocampus Size: 0/5000
+Epoch 10/10, Acc: 0.9863, Hippocampus Size: 0/5000
+Injecting 6000 novelty samples into the training data...
+
+--- Starting Training (With Hippocampus) ---
+Epoch 1/10, Acc: 0.9196, Hippocampus Size: 5000/5000
+Epoch 2/10, Acc: 0.9193, Hippocampus Size: 5000/5000
+Epoch 3/10, Acc: 0.9202, Hippocampus Size: 5000/5000
+Epoch 4/10, Acc: 0.9192, Hippocampus Size: 5000/5000
+Epoch 5/10, Acc: 0.9241, Hippocampus Size: 5000/5000
+Epoch 6/10, Acc: 0.9204, Hippocampus Size: 5000/5000
+Epoch 7/10, Acc: 0.9174, Hippocampus Size: 5000/5000
+Epoch 8/10, Acc: 0.9217, Hippocampus Size: 5000/5000
+Epoch 9/10, Acc: 0.9141, Hippocampus Size: 5000/5000
+Epoch 10/10, Acc: 0.9232, Hippocampus Size: 5000/5000
+
+==================================================
+                      RESULTS
+==================================================
+Novelty Fraction in Training Data: 10.0%
+Final Accuracy (Baseline):      0.9863
+Final Accuracy (w/ Hippocampus):  0.9232
+==================================================
+
+Experiment 3:
+Injecting 6000 novelty samples into the training data...
+
+--- Starting Training (Without Hippocampus) ---
+Epoch 1/10, Acc: 0.9858, Hippocampus Size: 0/8000
+Epoch 2/10, Acc: 0.9880, Hippocampus Size: 0/8000
+Epoch 3/10, Acc: 0.9894, Hippocampus Size: 0/8000
+Epoch 4/10, Acc: 0.9894, Hippocampus Size: 0/8000
+Epoch 5/10, Acc: 0.9910, Hippocampus Size: 0/8000
+Epoch 6/10, Acc: 0.9877, Hippocampus Size: 0/8000
+Epoch 7/10, Acc: 0.9896, Hippocampus Size: 0/8000
+Epoch 8/10, Acc: 0.9895, Hippocampus Size: 0/8000
+Epoch 9/10, Acc: 0.9900, Hippocampus Size: 0/8000
+Epoch 10/10, Acc: 0.9863, Hippocampus Size: 0/8000
+Injecting 6000 novelty samples into the training data...
+
+--- Starting Training (With Hippocampus) ---
+Epoch 1/10, Acc: 0.9266, Hippocampus Size: 8000/8000
+Epoch 2/10, Acc: 0.9253, Hippocampus Size: 8000/8000
+Epoch 3/10, Acc: 0.9283, Hippocampus Size: 8000/8000
+Epoch 4/10, Acc: 0.9273, Hippocampus Size: 8000/8000
+Epoch 5/10, Acc: 0.9301, Hippocampus Size: 8000/8000
+Epoch 6/10, Acc: 0.9244, Hippocampus Size: 8000/8000
+Epoch 7/10, Acc: 0.9260, Hippocampus Size: 8000/8000
+Epoch 8/10, Acc: 0.9263, Hippocampus Size: 8000/8000
+Epoch 9/10, Acc: 0.9244, Hippocampus Size: 8000/8000
+Epoch 10/10, Acc: 0.9301, Hippocampus Size: 8000/8000
+
+==================================================
+                      RESULTS
+==================================================
+Novelty Fraction in Injecting 6000 novelty samples into the training data...
+
+--- Starting Training (Without Hippocampus) ---
+Epoch 1/10, Acc: 0.9858, Hippocampus Size: 0/8000
+Epoch 2/10, Acc: 0.9880, Hippocampus Size: 0/8000
+Epoch 3/10, Acc: 0.9894, Hippocampus Size: 0/8000
+Epoch 4/10, Acc: 0.9894, Hippocampus Size: 0/8000
+Epoch 5/10, Acc: 0.9910, Hippocampus Size: 0/8000
+Epoch 6/10, Acc: 0.9877, Hippocampus Size: 0/8000
+Epoch 7/10, Acc: 0.9896, Hippocampus Size: 0/8000
+Epoch 8/10, Acc: 0.9895, Hippocampus Size: 0/8000
+Epoch 9/10, Acc: 0.9900, Hippocampus Size: 0/8000
+Epoch 10/10, Acc: 0.9863, Hippocampus Size: 0/8000
+Injecting 6000 novelty samples into the training data...
+
+--- Starting Training (With Hippocampus) ---
+Epoch 1/10, Acc: 0.9266, Hippocampus Size: 8000/8000
+Epoch 2/10, Acc: 0.9253, Hippocampus Size: 8000/8000
+Epoch 3/10, Acc: 0.9283, Hippocampus Size: 8000/8000
+Epoch 4/10, Acc: 0.9273, Hippocampus Size: 8000/8000
+Epoch 5/10, Acc: 0.9301, Hippocampus Size: 8000/8000
+Epoch 6/10, Acc: 0.9244, Hippocampus Size: 8000/8000
+Epoch 7/10, Acc: 0.9260, Hippocampus Size: 8000/8000
+Epoch 8/10, Acc: 0.9263, Hippocampus Size: 8000/8000
+Epoch 9/10, Acc: 0.9244, Hippocampus Size: 8000/8000
+Epoch 10/10, Acc: 0.9301, Hippocampus Size: 8000/8000
+
+==================================================
+                      RESULTS
+==================================================
+Novelty Fraction in Training Data: 10.0%
+Final Accuracy (Baseline):      0.9863
+Final Accuracy (w/ Hippocampus):  0.9301
+==================================================Training Data: 10.0%
+Final Accuracy (Baseline):      0.9863
+Final Accuracy (w/ Hippocampus):  0.9301
+==================================================
+
+Experiment 4:
+Running baseline model (no hippocampus)...
+Injecting 6000 novelty samples into the training data...
+
+--- Starting Training (Without Hippocampus) ---
+Epoch 1/10, Acc: 0.9858, Hippocampus Size: 0/8000 (Inactive)
+Epoch 2/10, Acc: 0.9880, Hippocampus Size: 0/8000 (Inactive)
+Epoch 3/10, Acc: 0.9894, Hippocampus Size: 0/8000 (Inactive)
+Epoch 4/10, Acc: 0.9894, Hippocampus Size: 0/8000 (Inactive)
+Epoch 5/10, Acc: 0.9910, Hippocampus Size: 0/8000 (Inactive)
+Epoch 6/10, Acc: 0.9877, Hippocampus Size: 0/8000 (Inactive)
+Epoch 7/10, Acc: 0.9896, Hippocampus Size: 0/8000 (Inactive)
+Epoch 8/10, Acc: 0.9895, Hippocampus Size: 0/8000 (Inactive)
+Epoch 9/10, Acc: 0.9900, Hippocampus Size: 0/8000 (Inactive)
+Epoch 10/10, Acc: 0.9863, Hippocampus Size: 0/8000 (Inactive)
+
+Running model with hippocampus layer...
+Injecting 6000 novelty samples into the training data...
+
+--- Starting Training (With Hippocampus) ---
+Hippocampus will activate at the start of Epoch 3
+Epoch 1/10, Acc: 0.9858, Hippocampus Size: 0/8000 (Inactive)
+Epoch 2/10, Acc: 0.9880, Hippocampus Size: 0/8000 (Inactive)
+Epoch 3/10, Acc: 0.9913, Hippocampus Size: 7117/8000 (Active)
+Epoch 4/10, Acc: 0.9887, Hippocampus Size: 8000/8000 (Active)
+Epoch 5/10, Acc: 0.9891, Hippocampus Size: 8000/8000 (Active)
+Epoch 6/10, Acc: 0.9906, Hippocampus Size: 8000/8000 (Active)
+Epoch 7/10, Acc: 0.9863, Hippocampus Size: 8000/8000 (Active)
+Epoch 8/10, Acc: 0.9888, Hippocampus Size: 8000/8000 (Active)
+Epoch 9/10, Acc: 0.9886, Hippocampus Size: 8000/8000 (Active)
+Epoch 10/10, Acc: 0.9910, Hippocampus Size: 8000/8000 (Active)
+
+==================================================
+                      RESULTS
+==================================================
+Novelty Fraction in Training Data: 10.0%
+Hippocampus Activation Epoch: 2
+Final Accuracy (Baseline):      0.9863
+Final Accuracy (w/ Hippocampus):  0.9910
+==================================================
